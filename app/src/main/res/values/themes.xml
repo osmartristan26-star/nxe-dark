@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.NxeDark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/nxe_black</item>
+        <item name="android:colorBackground">@color/nxe_black</item>
+        <item name="android:statusBarColor">@color/nxe_black</item>
+        <item name="android:navigationBarColor">@color/nxe_black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.NxeDark.Fullscreen" parent="Theme.NxeDark">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>
