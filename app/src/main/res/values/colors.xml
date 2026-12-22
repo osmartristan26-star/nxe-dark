@@ -1,0 +1,8 @@
+<resources>
+    <color name="nxe_black">#FF000000</color>
+    <color name="nxe_panel">#FF0A1A0F</color>
+    <color name="nxe_green">#FF39FF14</color>
+    <color name="nxe_green_dim">#FF1F7A0A</color>
+    <color name="nxe_text">#FFFFFFFF</color>
+    <color name="nxe_text_dim">#FFB0C4B0</color>
+</resources>
